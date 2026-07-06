@@ -1,0 +1,34 @@
+# Build output
+build/
+dist/
+*.exe
+
+# IDE / Editor
+.vs/
+.vscode/
+.idea/
+*.user
+*.pro.user
+
+# WorkBuddy
+.workbuddy/
+
+# Large files (not for GitHub)
+ffmpeg-release-full.7z
+*.7z
+
+# Archival
+7za_extract/
+innosetup-6.7.3.exe
+backup_*/
+
+# Temporary
+__pycache__/
+*.pyc
+generate_icons.py
+
+# Qt
+*.moc
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
