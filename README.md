@@ -7,6 +7,8 @@
 ## 📖 软件简介
 
 VideoCut 是一款基于 ffmpeg 的视频批量裁剪桌面工具。通过可视化界面设置裁剪参数，实时预览裁剪效果，支持批量处理多个视频文件。
+<img width="1214" height="965" alt="ScreenShot_2026-07-18_134016_212" src="https://github.com/user-attachments/assets/776b545a-690b-4f2e-9229-59b1eea40f5e" />
+
 
 ## ✨ 核心功能
 
